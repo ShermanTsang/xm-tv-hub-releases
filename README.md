@@ -51,8 +51,11 @@ X-App-Code: xm-tv-hub
 ## 校验
 
 ```bash
-# 下载后核对 SHA-256（值见 manifest.json）
+# Linux
 sha256sum tv-hub-<version>-arm64-v8a.apk
+
+# macOS
+shasum -a 256 tv-hub-<version>-arm64-v8a.apk
 ```
 
 - 签名覆盖 manifest 的原始字节；重新序列化 JSON 会导致验签失败。
