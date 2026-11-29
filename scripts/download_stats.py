@@ -122,9 +122,6 @@ def build_releases(raw: list[dict]) -> list[dict]:
                 "publishedAt": release.get("published_at"),
                 "placeholder": tag in PLACEHOLDER_TAGS,
                 "apkDownloads": sum(asset["download_count"] for asset in apk_assets),
-                "allAssetDownloads": sum(
-                    asset["download_count"] for asset in release.get("assets", [])
-                ),
                 "assets": [
                     {
                         "name": asset["name"],
@@ -139,15 +136,21 @@ def build_releases(raw: list[dict]) -> list[dict]:
     return releases
 
 
-def load_previous_snapshots() -> list[dict]:
+def load_previous_data() -> dict | None:
     if not DATA_FILE.exists():
-        return []
+        return None
     try:
         data = json.loads(DATA_FILE.read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError) as error:
         print(f"warning: ignoring unreadable {DATA_FILE}: {error}", file=sys.stderr)
+        return None
+    return data if isinstance(data, dict) else None
+
+
+def previous_snapshots(previous: dict | None) -> list[dict]:
+    if not previous:
         return []
-    snapshots = data.get("snapshots", [])
+    snapshots = previous.get("snapshots", [])
     return snapshots if isinstance(snapshots, list) else []
 
 
@@ -345,9 +348,9 @@ def main() -> int:
     installable = [item for item in releases if not item["placeholder"]]
     apk_total = sum(int(item["apkDownloads"]) for item in installable)
     all_apk_total = sum(int(item["apkDownloads"]) for item in releases)
-    all_asset_total = sum(int(item["allAssetDownloads"]) for item in releases)
 
-    snapshots = load_previous_snapshots()
+    previous = load_previous_data()
+    snapshots = previous_snapshots(previous)
     snapshots = [item for item in snapshots if item.get("date") != today.isoformat()]
     snapshots.append(
         {
@@ -366,7 +369,6 @@ def main() -> int:
         "totals": {
             "apk": apk_total,
             "apkAllReleases": all_apk_total,
-            "allAssets": all_asset_total,
         },
         "stats": {
             "total": apk_total,
@@ -377,6 +379,12 @@ def main() -> int:
         "releases": releases,
         "snapshots": snapshots,
     }
+
+    # A rerun on the same day with unchanged counts should be a no-op, including
+    # the timestamp, so the workflow does not create an empty commit.
+    comparable = ("totals", "stats", "releases", "snapshots")
+    if previous is not None and all(previous.get(key) == data[key] for key in comparable):
+        data["generatedAt"] = previous.get("generatedAt", data["generatedAt"])
 
     DATA_FILE.parent.mkdir(parents=True, exist_ok=True)
     DATA_FILE.write_text(
