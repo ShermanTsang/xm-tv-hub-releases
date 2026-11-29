@@ -42,7 +42,18 @@ Android TV / Android 安装包请前往 [Releases](https://github.com/ShermanTsa
 
 > 请只从本仓库 Release 页面获取安装包。`v0.1.0-test.1` 是更新链路验证用的占位文件，不可安装。
 
-本仓库只存放发布资产与更新清单，不包含应用源码。配置、凭据与播放记录都保留在本机。发布资产、渠道与校验方式见 [发布说明](docs/release.md)。
+本仓库只存放发布资产、更新清单与下载统计，不包含应用源码。配置、凭据与播放记录都保留在本机。发布资产、渠道与校验方式见 [发布说明](docs/release.md)。
+
+## 下载量
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShermanTsang/xm-tv-hub-releases/master/images/downloads-chart-dark.svg?v=2026-11-29">
+    <img src="https://raw.githubusercontent.com/ShermanTsang/xm-tv-hub-releases/master/images/downloads-chart.svg?v=2026-11-29" width="880" alt="下载量趋势：各版本 APK 下载计数与累计曲线">
+  </picture>
+</p>
+
+统计来自 GitHub Releases 的 APK 下载计数，每天自动更新；不含 R2 镜像下载，也不计 `v0.1.0-test.1` 占位包。GitHub 只保留累计值，曲线从首次快照起逐日积累。
 
 ## 链接
 

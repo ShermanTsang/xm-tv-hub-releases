@@ -1,0 +1,47 @@
+name: Download Stats
+
+# GitHub only exposes a cumulative download_count per release asset, so the
+# trend is built from daily snapshots. This workflow records one snapshot per
+# UTC day, renders the README SVG cards under images/, and commits them to the
+# default branch. It never builds or touches release assets.
+
+on:
+  schedule:
+    # 09:43 Asia/Shanghai; scheduled runs only fire from the default branch.
+    - cron: '43 1 * * *'
+  release:
+    types: [published, edited]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: download-stats
+  cancel-in-progress: true
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out the release repository
+        uses: actions/checkout@v4
+
+      - name: Record the snapshot and render the chart
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/download_stats.py
+
+      - name: Commit the refreshed stats
+        run: |
+          set -euo pipefail
+          if [ -z "$(git status --porcelain -- README.md data images)" ]; then
+            echo "download counts unchanged"
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md data images
+          git commit -m 'chore(stats): refresh download chart'
+          git push
