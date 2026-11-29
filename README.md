@@ -38,7 +38,7 @@
 
 ## 下载
 
-Android TV / Android 安装包请前往 [Releases](https://github.com/ShermanTsang/xm-tv-hub-releases/releases) 下载，按设备架构选择 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）。当前只发布 Android 产物；桌面与 iOS 尚未接入本仓库。
+Android TV / Android 安装包请前往 [Releases](https://github.com/ShermanTsang/xm-tv-hub-releases/releases) 下载：Android 8+ 按设备架构选择 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 6/7 请选择带 `-legacy` 后缀的对应架构包。当前只发布 Android 产物；桌面与 iOS 尚未接入本仓库。
 
 > 请只从本仓库 Release 页面获取安装包。`v0.1.0-test.1` 是更新链路验证用的占位文件，不可安装。
 

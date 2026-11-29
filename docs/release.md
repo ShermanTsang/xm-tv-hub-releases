@@ -8,10 +8,15 @@
 
 | 资产 | 说明 |
 | --- | --- |
-| `tv-hub-<version>-arm64-v8a.apk` | 64 位 Android 安装包 |
-| `tv-hub-<version>-armeabi-v7a.apk` | 32 位 Android 安装包 |
+| `tv-hub-<version>-arm64-v8a.apk` | 64 位 Android 8+ 安装包（modern） |
+| `tv-hub-<version>-armeabi-v7a.apk` | 32 位 Android 8+ 安装包（modern） |
+| `tv-hub-<version>-arm64-v8a-legacy.apk` | 64 位 Android 6/7 兼容包（legacy，不含 Python/Node） |
+| `tv-hub-<version>-armeabi-v7a-legacy.apk` | 32 位 Android 6/7 兼容包（legacy，不含 Python/Node） |
 | `manifest.json` | 版本、渠道、ABI、文件大小与 SHA-256 清单 |
 | `manifest.json.sig` | 对 `manifest.json` 原始字节的 Ed25519 签名 |
+
+- 每个发布同时提供 modern 与 legacy 两种包；Android 8+ 使用不带 `-legacy` 的包，Android 6/7 使用带 `-legacy` 的包。
+- `manifest.json` 中的 `package_type` 分别为 `apk`（modern）与 `apk-legacy`（legacy）。
 
 - `manifest.json.sig` 是 64 字节原始签名，不是 Base64。
 - 同一 tag 的资产不可变；需要修复时请发布新版本，不要覆盖旧 tag。
