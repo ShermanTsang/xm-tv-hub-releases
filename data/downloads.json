@@ -1,35 +1,65 @@
 {
   "schemaVersion": 1,
   "repo": "ShermanTsang/xm-tv-hub-releases",
-  "generatedAt": "2026-11-29T08:53:38Z",
+  "generatedAt": "2026-11-30T10:36:34Z",
   "totals": {
-    "apk": 258,
-    "apkAllReleases": 275
+    "apk": 294,
+    "apkAllReleases": 312
   },
   "stats": {
-    "total": 258,
-    "day": null,
+    "total": 294,
+    "day": 36,
     "week": null,
     "month": null
   },
   "releases": [
+    {
+      "tag": "v0.2.0-beta.2",
+      "name": "TV Hub 0.2.0-beta.2",
+      "prerelease": true,
+      "publishedAt": "2026-11-29T14:59:32Z",
+      "placeholder": false,
+      "apkDownloads": 23,
+      "assets": [
+        {
+          "name": "tv-hub-0.2.0-beta.2-arm64-v8a-legacy.apk",
+          "abi": "arm64-v8a",
+          "downloads": 3
+        },
+        {
+          "name": "tv-hub-0.2.0-beta.2-arm64-v8a.apk",
+          "abi": "arm64-v8a",
+          "downloads": 10
+        },
+        {
+          "name": "tv-hub-0.2.0-beta.2-armeabi-v7a-legacy.apk",
+          "abi": "32 位",
+          "downloads": 2
+        },
+        {
+          "name": "tv-hub-0.2.0-beta.2-armeabi-v7a.apk",
+          "abi": "32 位",
+          "downloads": 8
+        }
+      ]
+    },
     {
       "tag": "v0.2.0-beta.1",
       "name": "TV Hub 0.2.0-beta.1",
       "prerelease": true,
       "publishedAt": "2026-11-28T02:49:34Z",
       "placeholder": false,
-      "apkDownloads": 258,
+      "apkDownloads": 271,
       "assets": [
         {
           "name": "tv-hub-0.2.0-beta.1-arm64-v8a.apk",
           "abi": "arm64-v8a",
-          "downloads": 132
+          "downloads": 137
         },
         {
           "name": "tv-hub-0.2.0-beta.1-armeabi-v7a.apk",
           "abi": "32 位",
-          "downloads": 126
+          "downloads": 134
         }
       ]
     },
@@ -39,12 +69,12 @@
       "prerelease": true,
       "publishedAt": "2026-11-25T01:18:07Z",
       "placeholder": true,
-      "apkDownloads": 17,
+      "apkDownloads": 18,
       "assets": [
         {
           "name": "tv-hub-0.1.0-test.apk",
           "abi": "其他",
-          "downloads": 17
+          "downloads": 18
         }
       ]
     }
@@ -57,6 +87,16 @@
       "byTag": {
         "v0.2.0-beta.1": 258,
         "v0.1.0-test.1": 17
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "apk": 294,
+      "apkAllReleases": 312,
+      "byTag": {
+        "v0.2.0-beta.2": 23,
+        "v0.2.0-beta.1": 271,
+        "v0.1.0-test.1": 18
       }
     }
   ]
