@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "repo": "ShermanTsang/xm-tv-hub-releases",
-  "generatedAt": "2026-11-30T10:36:34Z",
+  "generatedAt": "2026-12-01T18:06:03Z",
   "totals": {
-    "apk": 294,
-    "apkAllReleases": 312
+    "apk": 366,
+    "apkAllReleases": 384
   },
   "stats": {
-    "total": 294,
-    "day": 36,
+    "total": 366,
+    "day": 72,
     "week": null,
     "month": null
   },
@@ -19,27 +19,27 @@
       "prerelease": true,
       "publishedAt": "2026-11-29T14:59:32Z",
       "placeholder": false,
-      "apkDownloads": 23,
+      "apkDownloads": 85,
       "assets": [
         {
           "name": "tv-hub-0.2.0-beta.2-arm64-v8a-legacy.apk",
           "abi": "arm64-v8a",
-          "downloads": 3
+          "downloads": 8
         },
         {
           "name": "tv-hub-0.2.0-beta.2-arm64-v8a.apk",
           "abi": "arm64-v8a",
-          "downloads": 10
+          "downloads": 29
         },
         {
           "name": "tv-hub-0.2.0-beta.2-armeabi-v7a-legacy.apk",
           "abi": "32 位",
-          "downloads": 2
+          "downloads": 10
         },
         {
           "name": "tv-hub-0.2.0-beta.2-armeabi-v7a.apk",
           "abi": "32 位",
-          "downloads": 8
+          "downloads": 38
         }
       ]
     },
@@ -49,17 +49,17 @@
       "prerelease": true,
       "publishedAt": "2026-11-28T02:49:34Z",
       "placeholder": false,
-      "apkDownloads": 271,
+      "apkDownloads": 281,
       "assets": [
         {
           "name": "tv-hub-0.2.0-beta.1-arm64-v8a.apk",
           "abi": "arm64-v8a",
-          "downloads": 137
+          "downloads": 145
         },
         {
           "name": "tv-hub-0.2.0-beta.1-armeabi-v7a.apk",
           "abi": "32 位",
-          "downloads": 134
+          "downloads": 136
         }
       ]
     },
@@ -96,6 +96,16 @@
       "byTag": {
         "v0.2.0-beta.2": 23,
         "v0.2.0-beta.1": 271,
+        "v0.1.0-test.1": 18
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "apk": 366,
+      "apkAllReleases": 384,
+      "byTag": {
+        "v0.2.0-beta.2": 85,
+        "v0.2.0-beta.1": 281,
         "v0.1.0-test.1": 18
       }
     }
