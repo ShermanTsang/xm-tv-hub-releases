@@ -48,8 +48,8 @@ Android TV / Android 安装包请前往 [Releases](https://github.com/ShermanTsa
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShermanTsang/xm-tv-hub-releases/master/images/downloads-chart-dark.svg?v=2026-12-09">
-    <img src="https://raw.githubusercontent.com/ShermanTsang/xm-tv-hub-releases/master/images/downloads-chart.svg?v=2026-12-09" width="880" alt="下载量趋势：各版本 APK 下载计数与累计曲线">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShermanTsang/xm-tv-hub-releases/master/images/downloads-chart-dark.svg?v=2026-12-10">
+    <img src="https://raw.githubusercontent.com/ShermanTsang/xm-tv-hub-releases/master/images/downloads-chart.svg?v=2026-12-10" width="880" alt="下载量趋势：各版本 APK 下载计数与累计曲线">
   </picture>
 </p>
 

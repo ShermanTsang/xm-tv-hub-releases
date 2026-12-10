@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "repo": "ShermanTsang/xm-tv-hub-releases",
-  "generatedAt": "2026-12-09T13:39:45Z",
+  "generatedAt": "2026-12-10T15:58:55Z",
   "totals": {
-    "apk": 538,
-    "apkAllReleases": 556
+    "apk": 545,
+    "apkAllReleases": 563
   },
   "stats": {
-    "total": 538,
-    "day": 8,
-    "week": 162,
+    "total": 545,
+    "day": 7,
+    "week": 169,
     "month": null
   },
   "releases": [
@@ -19,37 +19,37 @@
       "prerelease": true,
       "publishedAt": "2026-12-04T09:57:08Z",
       "placeholder": false,
-      "apkDownloads": 113,
+      "apkDownloads": 120,
       "assets": [
         {
           "name": "tv-hub-0.2.0-beta.3-arm64-v8a-legacy.apk",
           "abi": "arm64-v8a",
-          "downloads": 13
+          "downloads": 14
         },
         {
           "name": "tv-hub-0.2.0-beta.3-arm64-v8a.apk",
           "abi": "arm64-v8a",
-          "downloads": 59
+          "downloads": 60
         },
         {
           "name": "tv-hub-0.2.0-beta.3-armeabi-v7a-legacy.apk",
           "abi": "32 位",
-          "downloads": 15
+          "downloads": 16
         },
         {
           "name": "tv-hub-0.2.0-beta.3-armeabi-v7a.apk",
           "abi": "32 位",
-          "downloads": 14
+          "downloads": 16
         },
         {
           "name": "tv-hub-0.2.0-beta.3-universal-legacy.apk",
           "abi": "其他",
-          "downloads": 5
+          "downloads": 6
         },
         {
           "name": "tv-hub-0.2.0-beta.3-universal.apk",
           "abi": "其他",
-          "downloads": 7
+          "downloads": 8
         }
       ]
     },
@@ -219,6 +219,17 @@
       "apkAllReleases": 556,
       "byTag": {
         "v0.2.0-beta.3": 113,
+        "v0.2.0-beta.2": 130,
+        "v0.2.0-beta.1": 295,
+        "v0.1.0-test.1": 18
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "apk": 545,
+      "apkAllReleases": 563,
+      "byTag": {
+        "v0.2.0-beta.3": 120,
         "v0.2.0-beta.2": 130,
         "v0.2.0-beta.1": 295,
         "v0.1.0-test.1": 18
