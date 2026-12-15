@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "repo": "ShermanTsang/xm-tv-hub-releases",
-  "generatedAt": "2026-12-14T16:22:49Z",
+  "generatedAt": "2026-12-15T20:53:56Z",
   "totals": {
-    "apk": 713,
-    "apkAllReleases": 731
+    "apk": 768,
+    "apkAllReleases": 786
   },
   "stats": {
-    "total": 713,
-    "day": 133,
-    "week": 192,
+    "total": 768,
+    "day": 55,
+    "week": 238,
     "month": null
   },
   "releases": [
@@ -19,37 +19,37 @@
       "prerelease": true,
       "publishedAt": "2026-12-13T15:14:58Z",
       "placeholder": false,
-      "apkDownloads": 121,
+      "apkDownloads": 148,
       "assets": [
         {
           "name": "tv-hub-0.2.0-beta.4-arm64-v8a-legacy.apk",
           "abi": "arm64-v8a",
-          "downloads": 14
+          "downloads": 15
         },
         {
           "name": "tv-hub-0.2.0-beta.4-arm64-v8a.apk",
           "abi": "arm64-v8a",
-          "downloads": 20
+          "downloads": 27
         },
         {
           "name": "tv-hub-0.2.0-beta.4-armeabi-v7a-legacy.apk",
           "abi": "32 位",
-          "downloads": 7
+          "downloads": 10
         },
         {
           "name": "tv-hub-0.2.0-beta.4-armeabi-v7a.apk",
           "abi": "32 位",
-          "downloads": 9
+          "downloads": 17
         },
         {
           "name": "tv-hub-0.2.0-beta.4-universal-legacy.apk",
           "abi": "其他",
-          "downloads": 38
+          "downloads": 40
         },
         {
           "name": "tv-hub-0.2.0-beta.4-universal.apk",
           "abi": "其他",
-          "downloads": 33
+          "downloads": 39
         }
       ]
     },
@@ -59,12 +59,12 @@
       "prerelease": true,
       "publishedAt": "2026-12-04T09:57:08Z",
       "placeholder": false,
-      "apkDownloads": 148,
+      "apkDownloads": 164,
       "assets": [
         {
           "name": "tv-hub-0.2.0-beta.3-arm64-v8a-legacy.apk",
           "abi": "arm64-v8a",
-          "downloads": 16
+          "downloads": 20
         },
         {
           "name": "tv-hub-0.2.0-beta.3-arm64-v8a.apk",
@@ -79,7 +79,7 @@
         {
           "name": "tv-hub-0.2.0-beta.3-armeabi-v7a.apk",
           "abi": "32 位",
-          "downloads": 19
+          "downloads": 26
         },
         {
           "name": "tv-hub-0.2.0-beta.3-universal-legacy.apk",
@@ -89,7 +89,7 @@
         {
           "name": "tv-hub-0.2.0-beta.3-universal.apk",
           "abi": "其他",
-          "downloads": 15
+          "downloads": 20
         }
       ]
     },
@@ -99,12 +99,12 @@
       "prerelease": true,
       "publishedAt": "2026-11-29T14:59:32Z",
       "placeholder": false,
-      "apkDownloads": 141,
+      "apkDownloads": 147,
       "assets": [
         {
           "name": "tv-hub-0.2.0-beta.2-arm64-v8a-legacy.apk",
           "abi": "arm64-v8a",
-          "downloads": 16
+          "downloads": 17
         },
         {
           "name": "tv-hub-0.2.0-beta.2-arm64-v8a.apk",
@@ -114,12 +114,12 @@
         {
           "name": "tv-hub-0.2.0-beta.2-armeabi-v7a-legacy.apk",
           "abi": "32 位",
-          "downloads": 23
+          "downloads": 27
         },
         {
           "name": "tv-hub-0.2.0-beta.2-armeabi-v7a.apk",
           "abi": "32 位",
-          "downloads": 55
+          "downloads": 56
         }
       ]
     },
@@ -129,17 +129,17 @@
       "prerelease": true,
       "publishedAt": "2026-11-28T02:49:34Z",
       "placeholder": false,
-      "apkDownloads": 303,
+      "apkDownloads": 309,
       "assets": [
         {
           "name": "tv-hub-0.2.0-beta.1-arm64-v8a.apk",
           "abi": "arm64-v8a",
-          "downloads": 155
+          "downloads": 156
         },
         {
           "name": "tv-hub-0.2.0-beta.1-armeabi-v7a.apk",
           "abi": "32 位",
-          "downloads": 148
+          "downloads": 153
         }
       ]
     },
@@ -317,6 +317,18 @@
         "v0.2.0-beta.3": 148,
         "v0.2.0-beta.2": 141,
         "v0.2.0-beta.1": 303,
+        "v0.1.0-test.1": 18
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "apk": 768,
+      "apkAllReleases": 786,
+      "byTag": {
+        "v0.2.0-beta.4": 148,
+        "v0.2.0-beta.3": 164,
+        "v0.2.0-beta.2": 147,
+        "v0.2.0-beta.1": 309,
         "v0.1.0-test.1": 18
       }
     }
