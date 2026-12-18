@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "repo": "ShermanTsang/xm-tv-hub-releases",
-  "generatedAt": "2026-12-17T07:46:26Z",
+  "generatedAt": "2026-12-18T07:13:15Z",
   "totals": {
-    "apk": 773,
-    "apkAllReleases": 791
+    "apk": 778,
+    "apkAllReleases": 796
   },
   "stats": {
-    "total": 773,
-    "day": 2,
-    "week": 228,
+    "total": 778,
+    "day": 5,
+    "week": 231,
     "month": null
   },
   "releases": [
@@ -19,7 +19,7 @@
       "prerelease": true,
       "publishedAt": "2026-12-13T15:14:58Z",
       "placeholder": false,
-      "apkDownloads": 153,
+      "apkDownloads": 158,
       "assets": [
         {
           "name": "tv-hub-0.2.0-beta.4-arm64-v8a-legacy.apk",
@@ -29,7 +29,7 @@
         {
           "name": "tv-hub-0.2.0-beta.4-arm64-v8a.apk",
           "abi": "arm64-v8a",
-          "downloads": 29
+          "downloads": 31
         },
         {
           "name": "tv-hub-0.2.0-beta.4-armeabi-v7a-legacy.apk",
@@ -44,12 +44,12 @@
         {
           "name": "tv-hub-0.2.0-beta.4-universal-legacy.apk",
           "abi": "其他",
-          "downloads": 41
+          "downloads": 42
         },
         {
           "name": "tv-hub-0.2.0-beta.4-universal.apk",
           "abi": "其他",
-          "downloads": 40
+          "downloads": 42
         }
       ]
     },
@@ -350,6 +350,18 @@
       "apkAllReleases": 791,
       "byTag": {
         "v0.2.0-beta.4": 153,
+        "v0.2.0-beta.3": 164,
+        "v0.2.0-beta.2": 147,
+        "v0.2.0-beta.1": 309,
+        "v0.1.0-test.1": 18
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "apk": 778,
+      "apkAllReleases": 796,
+      "byTag": {
+        "v0.2.0-beta.4": 158,
         "v0.2.0-beta.3": 164,
         "v0.2.0-beta.2": 147,
         "v0.2.0-beta.1": 309,

@@ -2,32 +2,32 @@
 <rect x="0.5" y="0.5" width="879" height="367" rx="14" fill="#0d1117" stroke="#30363d"/>
 <text x="40" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="650" fill="#e6edf3">下载量趋势</text>
 <text x="40" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#8b949e">GitHub Releases · APK 下载计数 · 每日更新</text>
-<text x="840" y="48" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="34" font-weight="700" fill="#e6edf3">773</text>
+<text x="840" y="48" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="34" font-weight="700" fill="#e6edf3">778</text>
 <text x="840" y="70" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#8b949e">累计下载</text>
 <line x1="40" y1="88" x2="840" y2="88" stroke="#30363d"/>
 <text x="40" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="600" fill="#e6edf3">累计下载趋势</text>
 <line x1="48" y1="130.0" x2="528" y2="130.0" stroke="#30363d" stroke-dasharray="3 4"/>
-<text x="42" y="134.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" fill="#8b949e">888</text>
+<text x="42" y="134.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" fill="#8b949e">894</text>
 <line x1="48" y1="206.0" x2="528" y2="206.0" stroke="#30363d" stroke-dasharray="3 4"/>
-<text x="42" y="210.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" fill="#8b949e">444</text>
+<text x="42" y="210.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" fill="#8b949e">447</text>
 <line x1="48" y1="282.0" x2="528" y2="282.0" stroke="#30363d" stroke-dasharray="3 4"/>
 <text x="42" y="286.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" fill="#8b949e">0</text>
-<path d="M 48.0,282.0 L 48.0,237.9 L 74.7,231.7 L 101.3,219.4 L 128.0,217.7 L 181.3,212.2 L 208.0,203.2 L 234.7,195.1 L 261.3,192.9 L 288.0,191.4 L 314.7,190.0 L 341.3,188.8 L 368.0,188.5 L 394.7,183.0 L 421.3,182.8 L 448.0,160.1 L 474.7,150.7 L 501.3,150.2 L 528.0,149.8 L 528.0,282.0 Z" fill="#58a6ff" fill-opacity="0.18"/>
-<polyline points="48.0,237.9 74.7,231.7 101.3,219.4 128.0,217.7 181.3,212.2 208.0,203.2 234.7,195.1 261.3,192.9 288.0,191.4 314.7,190.0 341.3,188.8 368.0,188.5 394.7,183.0 421.3,182.8 448.0,160.1 474.7,150.7 501.3,150.2 528.0,149.8" fill="none" stroke="#58a6ff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 48.0,282.0 L 48.0,238.2 L 73.3,232.1 L 98.5,219.8 L 123.8,218.1 L 174.3,212.7 L 199.6,203.7 L 224.8,195.7 L 250.1,193.5 L 275.4,192.0 L 300.6,190.6 L 325.9,189.4 L 351.2,189.1 L 376.4,183.6 L 401.7,183.5 L 426.9,160.9 L 452.2,151.5 L 477.5,151.0 L 502.7,150.7 L 528.0,149.8 L 528.0,282.0 Z" fill="#58a6ff" fill-opacity="0.18"/>
+<polyline points="48.0,238.2 73.3,232.1 98.5,219.8 123.8,218.1 174.3,212.7 199.6,203.7 224.8,195.7 250.1,193.5 275.4,192.0 300.6,190.6 325.9,189.4 351.2,189.1 376.4,183.6 401.7,183.5 426.9,160.9 452.2,151.5 477.5,151.0 502.7,150.7 528.0,149.8" fill="none" stroke="#58a6ff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="528.0" cy="149.8" r="4.5" fill="#58a6ff" stroke="#0d1117" stroke-width="2"/>
 <text x="48" y="302" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10.5" fill="#8b949e">11-29</text>
-<text x="528" y="302" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10.5" fill="#8b949e">12-17</text>
+<text x="528" y="302" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10.5" fill="#8b949e">12-18</text>
 <text x="560" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="600" fill="#e6edf3">各版本下载</text>
 <circle cx="756" cy="107" r="3" fill="#58a6ff"/>
 <text x="764" y="111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" fill="#8b949e">arm64</text>
 <circle cx="800" cy="107" r="3" fill="#3fb950"/>
 <text x="808" y="111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" fill="#8b949e">32 位</text>
 <text x="560" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#e6edf3">v0.2.0-beta.4</text>
-<text x="840" y="140" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#e6edf3">153</text>
+<text x="840" y="140" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#e6edf3">158</text>
 <rect x="560" y="148" width="280" height="11" rx="3" fill="#21262d"/>
-<rect x="560.0" y="148" width="39.9" height="11" rx="3" fill="#58a6ff"/>
-<rect x="599.9" y="148" width="25.4" height="11" rx="3" fill="#3fb950"/>
-<rect x="625.2" y="148" width="73.4" height="11" rx="3" fill="#8b949e"/>
+<rect x="560.0" y="148" width="41.7" height="11" rx="3" fill="#58a6ff"/>
+<rect x="601.7" y="148" width="25.4" height="11" rx="3" fill="#3fb950"/>
+<rect x="627.1" y="148" width="76.1" height="11" rx="3" fill="#8b949e"/>
 <text x="560" y="178" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#e6edf3">v0.2.0-beta.3</text>
 <text x="840" y="178" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#e6edf3">164</text>
 <rect x="560" y="186" width="280" height="11" rx="3" fill="#21262d"/>
@@ -46,5 +46,5 @@
 <rect x="701.4" y="262" width="138.6" height="11" rx="3" fill="#3fb950"/>
 <line x1="40" y1="316" x2="840" y2="316" stroke="#30363d"/>
 <text x="40" y="342" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10.5" fill="#8b949e">不含 R2 镜像下载与 v0.1.0-test.1 占位包 · 累计值来自 GitHub Releases</text>
-<text x="840" y="342" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10.5" fill="#8b949e">更新于 2026-12-17</text>
+<text x="840" y="342" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10.5" fill="#8b949e">更新于 2026-12-18</text>
 </svg>
