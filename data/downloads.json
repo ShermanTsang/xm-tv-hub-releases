@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "repo": "ShermanTsang/xm-tv-hub-releases",
-  "generatedAt": "2026-12-29T08:50:01Z",
+  "generatedAt": "2026-12-30T08:39:42Z",
   "totals": {
-    "apk": 870,
-    "apkAllReleases": 889
+    "apk": 892,
+    "apkAllReleases": 911
   },
   "stats": {
-    "total": 870,
-    "day": 2,
-    "week": 16,
-    "month": 612
+    "total": 892,
+    "day": 22,
+    "week": 33,
+    "month": 598
   },
   "releases": [
     {
@@ -19,37 +19,37 @@
       "prerelease": true,
       "publishedAt": "2026-12-13T15:14:58Z",
       "placeholder": false,
-      "apkDownloads": 206,
+      "apkDownloads": 219,
       "assets": [
         {
           "name": "tv-hub-0.2.0-beta.4-arm64-v8a-legacy.apk",
           "abi": "arm64-v8a",
-          "downloads": 19
+          "downloads": 22
         },
         {
           "name": "tv-hub-0.2.0-beta.4-arm64-v8a.apk",
           "abi": "arm64-v8a",
-          "downloads": 46
+          "downloads": 48
         },
         {
           "name": "tv-hub-0.2.0-beta.4-armeabi-v7a-legacy.apk",
           "abi": "32 位",
-          "downloads": 17
+          "downloads": 19
         },
         {
           "name": "tv-hub-0.2.0-beta.4-armeabi-v7a.apk",
           "abi": "32 位",
-          "downloads": 22
+          "downloads": 25
         },
         {
           "name": "tv-hub-0.2.0-beta.4-universal-legacy.apk",
           "abi": "其他",
-          "downloads": 51
+          "downloads": 53
         },
         {
           "name": "tv-hub-0.2.0-beta.4-universal.apk",
           "abi": "其他",
-          "downloads": 51
+          "downloads": 52
         }
       ]
     },
@@ -59,37 +59,37 @@
       "prerelease": true,
       "publishedAt": "2026-12-04T09:57:08Z",
       "placeholder": false,
-      "apkDownloads": 183,
+      "apkDownloads": 192,
       "assets": [
         {
           "name": "tv-hub-0.2.0-beta.3-arm64-v8a-legacy.apk",
           "abi": "arm64-v8a",
-          "downloads": 23
+          "downloads": 24
         },
         {
           "name": "tv-hub-0.2.0-beta.3-arm64-v8a.apk",
           "abi": "arm64-v8a",
-          "downloads": 69
+          "downloads": 70
         },
         {
           "name": "tv-hub-0.2.0-beta.3-armeabi-v7a-legacy.apk",
           "abi": "32 位",
-          "downloads": 23
+          "downloads": 25
         },
         {
           "name": "tv-hub-0.2.0-beta.3-armeabi-v7a.apk",
           "abi": "32 位",
-          "downloads": 31
+          "downloads": 33
         },
         {
           "name": "tv-hub-0.2.0-beta.3-universal-legacy.apk",
           "abi": "其他",
-          "downloads": 12
+          "downloads": 14
         },
         {
           "name": "tv-hub-0.2.0-beta.3-universal.apk",
           "abi": "其他",
-          "downloads": 25
+          "downloads": 26
         }
       ]
     },
@@ -495,6 +495,18 @@
       "byTag": {
         "v0.2.0-beta.4": 206,
         "v0.2.0-beta.3": 183,
+        "v0.2.0-beta.2": 167,
+        "v0.2.0-beta.1": 314,
+        "v0.1.0-test.1": 19
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "apk": 892,
+      "apkAllReleases": 911,
+      "byTag": {
+        "v0.2.0-beta.4": 219,
+        "v0.2.0-beta.3": 192,
         "v0.2.0-beta.2": 167,
         "v0.2.0-beta.1": 314,
         "v0.1.0-test.1": 19
